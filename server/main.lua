@@ -225,7 +225,7 @@ RegisterNetEvent('qbx_jewelery:server:succeshackdoor', function()
 
     electricalBusy = nil
     startedElectrical[source] = nil
-    exports.qbx_core:Notify(source, 'Hack successful')
+    exports.qbx_core:Notify(source, locale('notify.hack_success'))
     TriggerEvent('ox_doorlock:setState', doorEntrance.id, 0)
 end)
 

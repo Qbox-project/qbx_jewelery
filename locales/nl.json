@@ -12,6 +12,8 @@
         "noitem": "Je hebt geen %s bij je",
         "police": "Overval op juwelier Vangelico gemeld",
         "nopolice": "Niet genoeg politieagenten (%s vereist)",
+        "hack_success": "Hack gelukt",
+        "hack_failed": "Hack mislukt",
         "reward_dropped": "Je hebt enkele juwelen laten vallen"
     }
 }

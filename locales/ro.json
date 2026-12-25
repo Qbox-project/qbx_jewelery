@@ -12,6 +12,8 @@
         "noitem": "Nu ai %s",
         "police": "Jaf la Vangelico raportat",
         "nopolice": "Nu se află destulă poliție (%s Necesari)",
+        "hack_success": "Sistemul a fost spart",
+        "hack_failed": "Spargerea sistemului a eșuat",
         "reward_dropped": "Ai scăpat niște bijuterii"
     }
 }

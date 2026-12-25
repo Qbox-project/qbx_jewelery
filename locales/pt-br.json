@@ -12,6 +12,8 @@
         "noitem": "Você não tem um(a) %s com você",
         "police": "Roubo na joalheria Vangelico reportado",
         "nopolice": "Policiais Insuficientes (%s Requeridos)",
+        "hack_success": "Hack bem-sucedido",
+        "hack_failed": "Falha no hack",
         "reward_dropped": "Você derrubou algumas joias"
     }
 }

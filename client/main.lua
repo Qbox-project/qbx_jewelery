@@ -120,7 +120,7 @@ AddEventHandler('qbx_jewelery:client:electricalHandler', function()
             exports.qbx_core:Notify(reason, 'error')
         elseif result == -1 then -- Some error
             TriggerServerEvent('qbx_jewelery:server:failedhackdoor')
-            exports.qbx_core:Notify('Failed hack', 'error')
+            exports.qbx_core:Notify(locale('notify.hack_failed'), 'error')
             print('Error occured', reason)
         end
         Wait(GetAnimDuration(animDictBox, 'exit') * 1000)
