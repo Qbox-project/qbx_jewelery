@@ -12,6 +12,8 @@
         "noitem": "Nemáte s sebou %s",
         "police": "Vangelico Oznámila loupež v obchodě",
         "nopolice": "Nedostatek policistů (%s Požadovaný)",
+        "hack_success": "Hacknutí se podařilo",
+        "hack_failed": "Hacknutí se nezdařilo",
         "reward_dropped": "Upadly vám nějaké šperky"
     }
 }

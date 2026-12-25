@@ -12,6 +12,8 @@
     "noitem": "Yanında bir %s yok",
     "police": "Vangelico Mağazası soygunu bildirildi",
     "nopolice": "Yeterli Polis Yok (%s Gerekli)",
+    "hack_success": "Hackleme başarılı",
+    "hack_failed": "Hackleme başarısız",
     "reward_dropped": "Biraz mücevher düşürdün"
   }
 }

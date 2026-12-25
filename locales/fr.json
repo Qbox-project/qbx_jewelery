@@ -12,6 +12,8 @@
         "noitem": "Vous n'avez pas de %s avec vous",
         "police": "Braquage de la Bijouterie Vangelico reportée",
         "nopolice": "Pas assez de policiers (%s Requis)",
+        "hack_success": "Piratage réussi",
+        "hack_failed": "Échec du piratage",
         "reward_dropped": "Vous avez fait tomber quelques bijoux"
     }
 }

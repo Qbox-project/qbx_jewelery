@@ -12,6 +12,8 @@
         "noitem": "Nie masz przy sobie %s",
         "police": "Zgłoszono napad na sklep Vangelico",
         "nopolice": "Niewystarczająca liczba policjantów (wymagani %s)",
+        "hack_success": "Hakowanie udane",
+        "hack_failed": "Hakowanie nieudane",
         "reward_dropped": "Upuszczono część klejnotów"
     }
 }

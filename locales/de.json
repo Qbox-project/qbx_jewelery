@@ -12,6 +12,8 @@
         "noitem": "Du hast kein %s bei dir",
         "police": "Raubüberfall im Vangelico-Geschäft gemeldet",
         "nopolice": "Nicht genügend Polizisten im Dienst (%s benötigt)",
+        "hack_success": "Hack erfolgreich",
+        "hack_failed": "Hack fehlgeschlagen",
         "reward_dropped": "Du hast einige Juwelen fallen lassen"
     }
 }
