@@ -11,6 +11,7 @@
         "noweapon": "Vous n'avez pas d'arme en mains",
         "noitem": "Vous n'avez pas de %s avec vous",
         "police": "Braquage de la Bijouterie Vangelico reportée",
-        "nopolice": "Pas assez de policiers (%s Requis)"
+        "nopolice": "Pas assez de policiers (%s Requis)",
+        "reward_dropped": "Vous avez fait tomber quelques bijoux"
     }
 }

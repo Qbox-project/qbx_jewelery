@@ -11,6 +11,7 @@
         "noweapon": "Nemáte zbraň v ruce",
         "noitem": "Nemáte s sebou %s",
         "police": "Vangelico Oznámila loupež v obchodě",
-        "nopolice": "Nedostatek policistů (%s Požadovaný)"
+        "nopolice": "Nedostatek policistů (%s Požadovaný)",
+        "reward_dropped": "Upadly vám nějaké šperky"
     }
 }
